@@ -15,7 +15,7 @@
 #
 
 TARGET_LINUX_KERNEL_VERSION := 3.18
-TARGET_SOC_BASE := exynos7880
+TARGET_SOC_BASE := exynos78X0
 
 
 BOARD_HWC_VERSION := libhwc1
@@ -23,7 +23,7 @@ BOARD_HWC_VERSION := libhwc1
 BOARD_USES_EXYNOS5_COMMON_GRALLOC := true
 BOARD_USES_EXYNOS_GRALLOC_VERSION := 0
 BOARD_USES_LEGACY_GRALLOC := true
-BOARD_EXYNOS_GRALLOC_INCLUDE_DIR := hardware/samsung_slsi-linaro/graphics/exynos7880/include
+BOARD_EXYNOS_GRALLOC_INCLUDE_DIR := hardware/samsung_slsi-linaro/graphics/$(TARGET_SOC_BASE)/include
 
 # VR Front buffer
 #BOARD_USES_VR_FRONT_BUFFER := true
